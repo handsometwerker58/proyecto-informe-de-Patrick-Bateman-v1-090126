@@ -1,0 +1,7 @@
+{
+  "name": "Copy of The Bateman Report",
+  "description": "An elite aesthetic analysis tool inspired by Patrick Bateman. Get judged on your visual order and professional discipline.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
